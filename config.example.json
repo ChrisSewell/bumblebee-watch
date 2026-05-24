@@ -1,0 +1,12 @@
+{
+  "bumblebee_bin": "bumblebee",
+  "profile": "baseline",
+  "exposure_catalog": null,
+  "roots": [],
+  "ecosystems": [],
+  "extra_args": [],
+  "reports_dir": "~/.bumblebee/reports",
+  "notifications": "findings_only",
+  "diff_runs": true,
+  "max_reports": 90
+}
